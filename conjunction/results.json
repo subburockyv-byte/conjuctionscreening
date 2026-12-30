@@ -1,0 +1,64 @@
+{
+ "data_commit": "93d481ce0bb48eadb909de8962d424078187d5e1",
+ "older_commit": "dd68cc343e94d19d5fb21e8d32d4b046c2b50cc2",
+ "start_jd": 2461404.788888889,
+ "catalogue": 18913,
+ "screened_leo": 14209,
+ "hours": 12,
+ "events": 11237,
+ "under_1km": 179,
+ "runtime_s": 40,
+ "convergence": {
+  "fine_events": 914,
+  "coarse_events": 914,
+  "fine_found_by_coarse_%": 100.0
+ },
+ "residual_pairs": 14251,
+ "median_gap_days": 3.19,
+ "residuals": {
+  "below 450 km / debris": {
+   "n": 17,
+   "median_km": 42.899,
+   "p90_km": 1223.429
+  },
+  "below 450 km / other": {
+   "n": 1916,
+   "median_km": 218.042,
+   "p90_km": 1240.568
+  },
+  "450-650 km / debris": {
+   "n": 235,
+   "median_km": 3.119,
+   "p90_km": 20.5
+  },
+  "450-650 km / other": {
+   "n": 9394,
+   "median_km": 16.4,
+   "p90_km": 61.162
+  },
+  "above 650 km / debris": {
+   "n": 2107,
+   "median_km": 0.628,
+   "p90_km": 2.949
+  },
+  "above 650 km / other": {
+   "n": 582,
+   "median_km": 0.486,
+   "p90_km": 2.955
+  }
+ },
+ "tamper": {
+  "false_positive_%": 1.03,
+  "detected_%": {
+   "0.1 deg": 1.3,
+   "0.5 deg": 19.8,
+   "1 deg": 20.5,
+   "5 deg": 86.1
+  },
+  "threshold_km": {
+   "450-650 km": 185.5,
+   "below 450 km": 2973.7,
+   "above 650 km": 17.8
+  }
+ }
+}

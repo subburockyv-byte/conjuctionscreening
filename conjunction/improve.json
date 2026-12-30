@@ -1,0 +1,22 @@
+{
+ "tamper": {
+  "altitude only": {
+   "false_positive_%": 1.03,
+   "0.5 deg": 19.8,
+   "1 deg": 20.5,
+   "5 deg": 86.1
+  },
+  "altitude + object type + data age + drag": {
+   "false_positive_%": 1.45,
+   "0.5 deg": 23.9,
+   "1 deg": 28.6,
+   "5 deg": 86.1
+  }
+ },
+ "brute_check": {
+  "objects": 1000,
+  "brute_force_events": 9,
+  "found_by_fast": 9,
+  "recall_%": 100.0
+ }
+}
